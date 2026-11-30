@@ -56,6 +56,7 @@ Contributions are welcome! Feel free to open an issue or submit a pull request i
 This project is licensed under the **GPL-2.0 License** — see the [LICENSE](LICENSE) file for details.
 
 ## Technsche Hinweis (Entwicklung)
+
 <li>Hauptdattei: index.html</li>
 </footer>
 
@@ -71,4 +72,5 @@ This project is licensed under the **GPL-2.0 License** — see the [LICENSE](LIC
 
 - **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3/JavaScript) - Fokus auf  Reponsives  Webdesign für mobile Endgeräte
 - **Hinweis zur NUtzung:** Dieses Repository dient ausschlißlich als Lern- und  Entwicklungprojekt: alleInhalte sind vorläufig.
+
 			GitHub | Impressum | Datenschutz
