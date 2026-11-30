@@ -54,6 +54,7 @@ Contributions are welcome! Feel free to open an issue or submit a pull request i
 ## License
 
 This project is licensed under the **GPL-2.0 License** — see the [LICENSE](LICENSE) file for details.
+
 ## Technsche Hinweis (Entwicklung)
 <li>Hauptdattei: index.html</li>
 </footer>
