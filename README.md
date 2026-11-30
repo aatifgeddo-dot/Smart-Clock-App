@@ -61,10 +61,9 @@ This project is licensed under the **GPL-2.0 License** — see the [LICENSE](LIC
 </footer>
 
 <p>© 2026 SMART CLOCK DIGITAL Alle Vorbehalten.<p>
-	
-	<p> 
-		<a href="impressum.html">Impressum</a>
-		<a href="datenschutz.html">Datenschutzerklärung</a>
+<p>
+	<a href="imppressum.html">Impressum</a>
+	<a href="datenschutz.html">Dtenschutzerklärung</a>
 	
 </p>
 
