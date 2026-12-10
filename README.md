@@ -77,3 +77,4 @@ This project is licensed under the **GPL-2.0 License** — see the [LICENSE](LIC
 - **Hinweis zur NUtzung:** Dieses Repository dient ausschlißlich als Lern- und  Entwicklungprojekt: alleInhalte sind vorläufig.
 
  	GitHub | Impressum | Datenschutz
+  </div>
