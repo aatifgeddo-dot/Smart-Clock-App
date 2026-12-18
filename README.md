@@ -1,4 +1,3 @@
-<img width="1774" height="887" alt="live-clock" src="https://github.com/user-attachments/assets/7130a0f6-7530-433e-82a6-4731892e0cdc" />
 
 # Modern Digital Clock
 
