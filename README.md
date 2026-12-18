@@ -1,3 +1,4 @@
+<img width="1774" height="887" alt="dezember_18" src="https://github.com/user-attachments/assets/c0bcac2b-40d2-468b-af6c-860d1b779cce" />
 
 # Modern Digital Clock
 
