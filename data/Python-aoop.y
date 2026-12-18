@@ -1,9 +1,4 @@
-ibrahim adam
-	
-22:21 (0 minutes ago)
-	
-	
-to me
+
 from flask import Flask, jsonify
 from flask_cors import CORS
 from datetime import datetime
